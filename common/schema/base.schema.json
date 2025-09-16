@@ -1,0 +1,18 @@
+{
+  "$id": "http://example.com/schemas/base.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "allOf": [
+    { "$ref": "http://example.com/schemas/common.schema.json" }
+  ],
+  "type": "object",
+  "properties": {
+    "sampleEnums": { "type": "string" },
+    "nested": {
+      "type": "object",
+      "properties": {
+        "statusEnums": { "type": "string" }
+      }
+    }
+  },
+  "required": ["sampleEnums"]
+}

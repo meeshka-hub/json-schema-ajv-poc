@@ -1,0 +1,13 @@
+{
+  "$id": "http://example.com/schemas/carrier.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "allOf": [
+    { "$ref": "http://example.com/schemas/base.schema.json" }
+  ],
+  "type": "object",
+  "properties": {
+    "carrierCode": { "type": "string" },
+    "fleetSize": { "type": "integer", "minimum": 0 }
+  },
+  "required": ["carrierCode"]
+}

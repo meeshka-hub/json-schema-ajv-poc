@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "build:schemas": "node scripts/generate-enums-schema.js"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

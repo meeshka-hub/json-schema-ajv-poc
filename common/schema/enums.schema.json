@@ -1,0 +1,50 @@
+{
+  "$id": "enums.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "colors": {
+      "type": "string",
+      "enum": [
+        "blue",
+        "green",
+        "red"
+      ]
+    },
+    "roles": {
+      "type": "string",
+      "enum": [
+        "admin",
+        "user",
+        "guest"
+      ]
+    },
+    "statuses": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "active",
+        "inactive"
+      ]
+    },
+    "default": {
+      "type": "string",
+      "enum": [
+        {
+          "blue": "blue",
+          "green": "green",
+          "red": "red"
+        },
+        {
+          "pending": "pending",
+          "active": "active",
+          "inactive": "inactive"
+        },
+        {
+          "admin": "admin",
+          "user": "user",
+          "guest": "guest"
+        }
+      ]
+    }
+  }
+}
